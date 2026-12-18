@@ -1,34 +1,90 @@
-Hi, I'm Rishad PT 👋
-AI/ML Engineer Trainee · Data Science Intern · Turning models into things people can use
+# Hi there, I'm Rishad PT 👋
 
-👨‍💻 About Me
-🎓 Computer Engineering graduate (B.E., 2026) from RR Institute of Technology, Bangalore
-💼 Currently a Data Science Intern at Luminar Technolab, Calicut
-🤖 I enjoy building machine learning models and putting them behind simple Django apps so people can actually use them
-🧹 Comfortable cleaning messy datasets, comparing algorithms, and picking what works best
-🎯 Looking for an AI/ML Engineer Trainee role where I can learn from an experienced team and contribute to real projects
+ 🤖 AI/ML Engineer Trainee | Data Science Enthusiast | Python Developer
 
+I'm a Computer Engineering graduate passionate about building intelligent solutions using Machine Learning, Deep Learning, and Data Science.
 
-🚀 Featured Projects
-🥑 Avocado Ripeness Classification
+Currently working as a **Data Science Intern at Luminar Technolab**, where I'm developing my skills in data analysis, machine learning, predictive modeling, and real-world data-driven applications.
 
-Classifies avocado ripeness into 5 classes from 8 measurements per sample, comparing Logistic Regression, Decision Tree, Random Forest and SVM. Includes a Django dashboard with a real-time prediction form and an accuracy comparison chart. Python Pandas Scikit-Learn Matplotlib Django
+- 🔭 Currently working on Data Science & Machine Learning projects.
+- 🌱 Learning Deep Learning, Generative AI, RAG, and LLMs.
+- 🤖 Interested in building practical AI/ML applications.
+- 📊 Enjoy exploring datasets, discovering patterns, and developing predictive models.
+- 💡 Passionate about continuous learning and solving real-world problems.
+- 📫 Reach me at: **rishadpt49@gmail.com**
 
-🛍️ Lulu Mall Sales Analysis & Customer Spending Prediction
+---
 
-Cleaned a simulated 6,000+ transaction dataset in 8 steps, explored category revenue, festival-season and footfall trends, predicted high-spending customers (Logistic Regression, Random Forest, Gradient Boosting), and segmented shoppers with K-Means for targeted marketing. Python Pandas NumPy Seaborn Scikit-Learn
+ 🛠️ Technical Skills
 
-🎓 Student Placement Prediction
+**Programming Languages**
+- Python
+- SQL
+- C++
 
-Cleaned a 20,600-record dataset (29 branch spellings standardized into 8, nulls and invalid values fixed, Salary dropped to prevent data leakage) and compared 5 models. Logistic Regression performed best at ~82% accuracy, and I identified overfitting in the Decision Tree (100% train vs 73% test). Python Pandas Scikit-Learn Seaborn
+**Data Science & Machine Learning**
+- Pandas, NumPy
+- Matplotlib, Seaborn
+- Scikit-Learn
+- EDA & Data Visualization
+- Classification, Regression & Clustering
 
+**Deep Learning & AI**
+- ANN, CNN, RNN, LSTM
+- TensorFlow & Keras
+- PyTorch
+- Transfer Learning
+- NLP
 
-🌱 Currently Learning & Exploring
-Generative AI: LLMs, RAG pipelines with LangChain, Hugging Face models
-Deep learning with PyTorch and TensorFlow/Keras (CNNs, RNNs, LSTMs, transfer learning)
-Deploying ML models as usable web apps
-📫 Let's Connect
+**Generative AI**
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- Hugging Face
 
-I'm open to AI/ML trainee and entry-level opportunities. Reach me on LinkedIn or at rishadpt49@gmail.com.
+**Tools & Frameworks**
+- Jupyter Notebook
+- Git & GitHub
+- Django
+- Streamlit
+- VS Code
 
-⭐ Thanks for stopping by!
+---
+
+### 🚀 Featured Projects
+
+**1. Avocado Ripeness Classification**
+- Developed a machine learning classification system to predict avocado ripeness into five classes.
+- Compared Logistic Regression, Decision Tree, Random Forest, and SVM.
+- Built a Django dashboard for real-time predictions.
+
+**2. Lulu Mall Sales Analysis & Customer Spending Prediction**
+- Performed EDA on 6,000+ transaction records.
+- Analyzed customer spending patterns, sales trends, and category revenue.
+- Built predictive models and performed customer segmentation using K-Means.
+
+**3. Student Placement Prediction**
+- Developed a machine learning model to predict student placement outcomes.
+- Performed data cleaning, preprocessing, and feature analysis.
+- Compared five machine learning algorithms and evaluated their performance.
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rishadptgit&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishadptgit&layout=compact&theme=tokyonight)
+
+---
+
+### 🤝 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/rishadpt
+- GitHub: https://github.com/rishadptgit
+- Email: rishadpt49@gmail.com
+
+---
+
+⭐ *Always learning, building, and exploring the world of Artificial Intelligence and Data Science.*
