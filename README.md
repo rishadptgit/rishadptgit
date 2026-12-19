@@ -63,6 +63,7 @@ Currently working as a **Data Science Intern at Luminar Technolab**, where I'm d
 - Performed EDA on 6,000+ transaction records.
 - Analyzed customer spending patterns, sales trends, and category revenue.
 - Built predictive models and performed customer segmentation using K-Means.
+- app link: lulu-mall-sales.streamlit.app
 
 **3. Student Placement Prediction**
 - Developed a machine learning model to predict student placement outcomes.
